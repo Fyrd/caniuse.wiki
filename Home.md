@@ -1,0 +1,1 @@
+Welcome to the caniuse-support-data wiki!
