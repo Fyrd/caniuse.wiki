@@ -2,6 +2,12 @@
 
 These are apps that visualize caniuse data in interesting ways:
 
+### ["When Can I Use" Web Widget](http://andismith.github.io/caniuse-widget/)
+
+Takes the CanIUse data and creates easy to embed web widgets for your site. Supports customization options.
+
+<img src="http://www.raymondcamden.com/img/caniusewidget.png">
+
 ### [Browserstats](http://btoe.ws/browserstats/)
 
 A pack chart powered by D3. Circles represent web browser families and within it, specific versions. Colors denote support.
