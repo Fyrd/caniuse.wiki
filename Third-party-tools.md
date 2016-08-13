@@ -13,6 +13,7 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 * [Sublime](http://timkl.xyz/sublime-text-caniuse/)
 * [Brackets](https://github.com/cfjedimaster/brackets-caniuse)
 * [Atom](https://atom.io/packages/caniuse)
+* [VSCode](https://marketplace.visualstudio.com/items?itemName=agauniyal.vscode-caniuse)
 
 ## Other plug-ins
 * [Slack](http://www.caniuse-bot.com/)
