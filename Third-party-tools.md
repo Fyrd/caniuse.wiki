@@ -5,7 +5,7 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 * [Autoprefixer](https://autoprefixer.github.io/)
 * [The CanIUse Embed](https://caniuse.bitsofco.de/)
 * [Doiuse...?](http://doiuse.herokuapp.com/) — Lint your CSS to check if features work
-*[CompatBot](http://www.compatbot.com) - Automated compatibility tests for your CSS files
+* [CompatBot](http://www.compatbot.com) - Automated compatibility tests for your CSS files
 
 ## Information & visualizations
 * [I want to use](http://iwanttouse.com/) — Select multiple features and see what % of users can use them
