@@ -10,7 +10,6 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 ## Information & visualizations
 * [I want to use](http://iwanttouse.com/) — Select multiple features and see what % of users can use them
 
-
 ## Plug-ins for editors
 * [Sublime](http://timkl.xyz/sublime-text-caniuse/)
 * [Brackets](https://github.com/cfjedimaster/brackets-caniuse)
@@ -18,7 +17,6 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 * [VSCode](https://marketplace.visualstudio.com/items?itemName=agauniyal.vscode-caniuse)
 
 ## Other plug-ins
-* [Slack](http://www.caniuse-bot.com/)
 * [Chrome](https://chrome.google.com/webstore/detail/can-i-use/kinefpelfmogilfkmjlbfkamgmofmedf)
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/caniuse/)
 * [Alfred](https://github.com/willfarrell/alfred-caniuse-workflow)
