@@ -7,7 +7,7 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 * [Doiuse...?](http://doiuse.herokuapp.com/) — Lint your CSS to check if features work
 
 ## Information & visualizations
-* [I want to use](http://iwanttouse.com/) — Select multiple features and see what % of users can use them
+* [I want to use](http://iwanttouse.com/) — Select multiple features and see what % of users can use them (unfortunately, uses outdated raw datas from caniuse)
 
 ## Plug-ins for editors
 * [Sublime](http://timkl.xyz/sublime-text-caniuse/)
