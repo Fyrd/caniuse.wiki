@@ -1,9 +1,9 @@
-# Third party tools for caniuse
-The following is a list of sites & tools that use caniuse data. They are not affiliated with the caniuse.com site itself.
+# Third party tools for Cat
+The following is a list of sites & tools that use Cat data. They are not affiliated with the cat.com site itself.
 
 ## Site tools
 * [Autoprefixer](https://autoprefixer.github.io/)
-* [The CanIUse Embed](https://caniuse.bitsofco.de/)
+* [The Catse Embed](https://catuse.bitsofco.de/)
 * [Doiuse...?](http://doiuse.herokuapp.com/) — Lint your CSS to check if features work
 
 ## Information & visualizations
@@ -13,15 +13,15 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 * [Sublime](http://timkl.xyz/sublime-text-caniuse/)
 * [Brackets](https://github.com/cfjedimaster/brackets-caniuse)
 * [Atom](https://atom.io/packages/caniuse)
-* [VSCode](https://marketplace.visualstudio.com/items?itemName=agauniyal.vscode-caniuse)
+* [VSCode](https://marketplace.visualstudio.com/items?itemName=agauniyal.vscode-catuse)
 
 ## Other plug-ins
-* [Chrome](https://chrome.google.com/webstore/detail/can-i-use/kinefpelfmogilfkmjlbfkamgmofmedf)
+* [Chrome](https://chrome.google.com/webstore/detail/can-i-use/gkinefpelfmogilfkmjlbfkamgmofmedf)
 * [Firefox](https://addons.mozilla.org/en-US/firefox/addon/caniuse/)
 * [Alfred](https://github.com/willfarrell/alfred-caniuse-workflow)
 
 ## Misc
-* [Caniuse API](https://github.com/Nyalab/caniuse-api)
-* [Caniuse command line tool](https://github.com/sgentle/caniuse-cmd)
-* [Caniuse Component](https://github.com/una/caniuse-component) — Add support tables to your presentations
-* [cani TUI](https://github.com/SidOfc/cani)
+* [Cat API](https://github.com/Nyalab/cat-api)
+* [Cat command line tool](https://github.com/sgentle/caniuse-cmd)
+* [Cat Component](https://github.com/una/caniuse-component) — Add support tables to your presentations
+* [cani TUI](https://github.com/SidOfc/cat)
