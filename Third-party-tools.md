@@ -25,3 +25,4 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 * [Caniuse command line tool](https://github.com/sgentle/caniuse-cmd)
 * [Caniuse Component](https://github.com/una/caniuse-component) — Add support tables to your presentations
 * [cani TUI](https://github.com/SidOfc/cani)
+* [@caniusebot on Twitter](https://twitter.com/caniusebot) – Can I Use? in your Twitter threads. (Use it by tweeting with your query like this: `@caniusebot !![query]`)
