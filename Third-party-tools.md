@@ -4,6 +4,7 @@ The following is a list of sites & tools that use caniuse data. They are not aff
 ## Site tools
 * [Autoprefixer](https://autoprefixer.github.io/)
 * [The CanIUse Embed](https://caniuse.bitsofco.de/)
+* [Caniuse Widgets](https://caniusewidgets.com/)
 
 ## Information & visualizations
 * [I want to use](http://iwanttouse.com/) — Select multiple features and see what % of users can use them (unfortunately, uses outdated raw datas from caniuse)
