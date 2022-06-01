@@ -2,9 +2,9 @@
 The following is a list of sites & tools that use caniuse data. They are not affiliated with the caniuse.com site itself.
 
 ## Site tools
+* [Caniuse Widgets](https://caniusewidgets.com/) - Embed the caniuse data into your website
 * [Autoprefixer](https://autoprefixer.github.io/)
 * [The CanIUse Embed](https://caniuse.bitsofco.de/)
-* [Caniuse Widgets](https://caniusewidgets.com/)
 
 ## Information & visualizations
 * [I want to use](http://iwanttouse.com/) — Select multiple features and see what % of users can use them (unfortunately, uses outdated raw datas from caniuse)
