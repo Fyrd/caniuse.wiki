@@ -6,7 +6,7 @@ These are apps that visualize caniuse data in interesting ways:
 
 Takes the CanIUse data and creates easy to embed web widgets for your site.
 
-<img src="http://www.raymondcamden.com/img/caniusewidget.png">
+![Screenshot of the widgets provided by caniusewidgets.com](https://cdn.caniusewidgets.com/screenshots/caniusewidgetscom.png)
 
 ### [Browserstats](http://btoe.ws/browserstats/)
 
