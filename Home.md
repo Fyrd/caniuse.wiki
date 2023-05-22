@@ -2,9 +2,9 @@
 
 These are apps that visualize caniuse data in interesting ways:
 
-### ["When Can I Use" Web Widget](http://andismith.github.io/caniuse-widget/)
+### ["Can I Use" Web Widgets](https://caniusewidgets.com/)
 
-Takes the CanIUse data and creates easy to embed web widgets for your site. Supports customization options.
+Takes the CanIUse data and creates easy to embed web widgets for your site.
 
 <img src="http://www.raymondcamden.com/img/caniusewidget.png">
 
